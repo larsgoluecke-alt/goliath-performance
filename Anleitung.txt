@@ -1,0 +1,2 @@
+iPhone: Dateien auf einen statischen HTTPS-Webhost hochladen (z.B. GitHub Pages). Adresse in Safari öffnen, Teilen > Zum Home-Bildschirm. Einmal online öffnen, danach Flugmodus testen. Kein PC beim Spielen nötig. ZIP allein ist keine installierbare iOS-App. Treffer antippen, nach Aufnahme Weiter. Bull-off: Abstand manuell eingeben. Caller verwendet Browserstimme, keine MP3s enthalten. Statistiken bleiben lokal im Browser.
+Windows: index.html im Browser öffnen; für PWA HTTPS oder localhost verwenden.
